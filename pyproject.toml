@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-ctf-toolkit"
+version = "0.1.0"
+description = "Python toolkit implementing classical and RSA cryptographic attacks for CTF challenges."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hrishikesh Harnoor", email = "harnoorhrishikesh@gmail.com" }]
+keywords = ["ctf", "cryptography", "rsa", "vigenere", "xor", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Security :: Cryptography",
+    "Intended Audience :: Education",
+]
+dependencies = [
+    "sympy>=1.11",
+    "pycryptodome>=3.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/hrishikesh/crypto-ctf-toolkit"
+Repository = "https://github.com/hrishikesh/crypto-ctf-toolkit"
+
+[tool.setuptools.packages.find]
+include = ["crypto_ctf_toolkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
